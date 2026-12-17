@@ -1,4 +1,4 @@
-# Kiểm tra máy đã đủ điều kiện sửa và render slide Yên Tử chưa.
+﻿# Kiểm tra máy đã đủ điều kiện sửa và render slide Yên Tử chưa.
 # Chạy:  powershell -NoProfile -ExecutionPolicy Bypass -File tools\kiem_tra_may.ps1
 # Thêm -CaiDat để tự cài python-pptx và font Montserrat (chỉ cho tài khoản Windows hiện tại).
 param([switch]$CaiDat)
